@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 20px; min-height: 1100px; }
+.relative { width: 320px; height: 100px; border: 1px solid red; margin: 10px 0; }
+.shifted { position: relative; left: 40px; top: 20px; width: 100px; height: 50px; background: #ff8888; }
+.wrapper { position: relative; width: 400px; height: 250px; margin: 20px auto; border: 1px solid green; }
+.top-right, .bottom-left, .center-box { position: absolute; width: 100px; height: 60px; border: 1px solid blue; text-align: center; }
+.top-right { right: 0; top: 0; }
+.bottom-left { left: 0; bottom: 0; }
+.center-box { left: 150px; top: 95px; }
+.layer { position: relative; width: 100px; height: 70px; margin-top: -35px; text-align: center; line-height: 70px; color: white; }
+.layer-red { background: #ff8888; left: 0; z-index: 1; }
+.layer-blue { background: #7e89eb; left: 35px; z-index: 2; }
+.layer-green { background: #4dee99; left: 70px; z-index: 3; }
+.fixed-note { position: fixed; top: 0; right: 0; padding: 10px; background: #c4cd14; }
+.long-text { width: 500px; margin: 40px auto; line-height: 1.7; }

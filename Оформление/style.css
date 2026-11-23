@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.color-box { width: 300px; height: 100px; padding: 10px; color: white; background-color: #4dee99; margin: 10px 0; }
+.border { width: 300px; height: 50px; margin: 10px 0; padding: 8px; }
+.solid { border: 5px solid blue; }
+.dotted { border: 5px dotted red; }
+.dashed { border: 2px dashed orange; }
+.double { border: 5px double orange; }
+.round, .corners { width: 200px; height: 100px; border: 1px solid green; margin: 10px 0; padding: 10px; }
+.round { border-radius: 30px; }
+.circle { width: 120px; height: 120px; border: 1px solid green; border-radius: 50%; text-align: center; line-height: 120px; }
+.corners { border-radius: 10px 30px 50px 70px; }
+.circle-markers { list-style-type: circle; }
+.square-markers { list-style-type: square; }
+.no-markers { list-style-type: none; }
+.letters { list-style-type: lower-alpha; }
+.pattern { width: 300px; height: 120px; padding: 10px; margin: 10px 0; background: repeating-linear-gradient(45deg, #eef 0 10px, #ccd 10px 20px); }

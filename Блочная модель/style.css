@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.parent { width: 500px; border: 1px solid red; padding: 10px; }
+.child { margin: 20px; padding: 25px; border: 1px solid green; }
+.wide { width: 300px; padding: 20px; border: 1px solid blue; box-sizing: border-box; margin: 10px 0; }
+.center { width: 300px; height: 60px; margin: 10px auto; border: 1px solid green; text-align: center; padding-top: 15px; box-sizing: border-box; }
+.inline-links { text-align: center; border: 1px solid red; padding: 10px; }
+.inline-links a { margin: 0 10px; }
+.inline-paragraph { display: inline; margin-right: 15px; }
+.row { text-align: right; border: 1px solid red; padding: 10px; }
+.item { display: inline-block; width: 100px; height: 70px; margin-left: 8px; border: 1px solid green; text-align: center; }
+.flex { display: flex; justify-content: space-around; width: 500px; height: 100px; border: 1px solid red; align-items: center; }
+.flex div { width: 70px; height: 50px; border: 1px solid green; text-align: center; line-height: 50px; }
