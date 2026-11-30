@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Задания по float</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        section { max-width: 800px; margin: 20px auto; padding: 14px; border: 1px solid #aaa; }
+        h1, h2 { font-weight: normal; }
+        .text-box { width: 600px; max-width: 100%; padding: 20px; margin: 12px auto; border: 1px solid black; text-align: justify; }
+        .right-box { float: right; width: 100px; height: 70px; margin: 20px 0 10px 20px; border: 1px solid green; }
+        .image-text { max-width: 700px; margin: 12px auto; line-height: 1.6; }
+        .picture { width: 120px; height: 90px; margin: 10px; border: 1px solid green; background: #eee; text-align: center; line-height: 90px; }
+        .picture-left { float: left; margin-left: 0; }
+        .picture-right { float: right; margin-right: 0; }
+        .float-parent { padding: 20px; border: 1px solid black; }
+        .float-child { width: 100px; height: 50px; margin: 0 10px; border: 1px solid green; text-align: center; }
+        .to-left { float: left; }
+        .to-right { float: right; }
+        .clearfix { clear: both; }
+        .many-boxes { width: 700px; max-width: 100%; padding: 20px; margin: 12px auto; border: 1px solid black; text-align: justify; }
+        .many-child { float: right; width: 130px; height: 70px; margin: 20px 0 10px 20px; border: 1px solid green; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Задания по float</h1>
+
+    <section>
+        <h2>1. Плавающий блок рядом с текстом</h2>
+        <div class="text-box">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean a dapibus magna, ac interdum nisl.
+            Suspendisse eget fringilla nibh, eu commodo arcu. Donec lacinia tempor velit sed tincidunt.
+            <div class="right-box"></div>
+            Aliquam porttitor nulla purus, vel vulputate ipsum faucibus sed. Phasellus sodales, lorem vel cursus
+            vehicula, ante purus lacinia dui, interdum fringilla massa eros ut dui. Текст продолжается рядом с блоком.
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Две картинки обтекаются текстом</h2>
+        <div class="image-text">
+            <div class="picture picture-left">Картинка 1</div>
+            <p>Текст начинается рядом с первой картинкой, которая прижата к левому краю. Добавим еще несколько предложений, чтобы увидеть обтекание.</p>
+            <div class="picture picture-right">Картинка 2</div>
+            <p>Вторая картинка находится справа. Текст обтекает и ее, а затем занимает всю ширину строки.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>3. Родитель без текста, блоки float слева</h2>
+        <div class="float-parent">
+            <div class="float-child to-left">text 1</div><div class="float-child to-left">text 2</div>
+            <div class="float-child to-left">text 3</div><div class="float-child to-left">text 4</div>
+            <div class="float-child to-left">text 5</div><div class="clearfix"></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Родитель без текста, блоки float справа</h2>
+        <div class="float-parent">
+            <div class="float-child to-right">text 1</div><div class="float-child to-right">text 2</div>
+            <div class="float-child to-right">text 3</div><div class="float-child to-right">text 4</div>
+            <div class="float-child to-right">text 5</div><div class="clearfix"></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>5. Несколько плавающих блоков с текстом</h2>
+        <div class="many-boxes">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean a dapibus magna, ac interdum nisl.
+            Suspendisse eget fringilla nibh, eu commodo arcu. Donec lacinia tempor velit sed tincidunt.
+            <div class="many-child">text 1</div><div class="many-child">text 2</div>
+            Aliquam porttitor nulla purus, vel vulputate ipsum faucibus sed. Phasellus sodales, lorem vel cursus
+            vehicula, ante purus lacinia dui, interdum fringilla massa eros ut dui. Текст продолжает обтекать блоки.
+        </div>
+    </section>
+</body>
+</html>
